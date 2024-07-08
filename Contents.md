@@ -1,7 +1,5 @@
 # Wiki Contents
 
-> The wiki is still developing.
-
 - [About](about)
 - Game rules
   - Basic rules
